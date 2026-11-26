@@ -1,0 +1,57 @@
+<html>
+    <head>
+        <title>Resume</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+    <body class="bg-gray-100 flex items-center justify-center min-h-screen">
+      <div class="bg-white w-full max-w-4xl mx-auto shadow-lg rounded-lg p-10 my-10 border border-gray-300">
+        <!-- Header section starts here-->
+        <div class="text-center mb-8">
+              <h1 class="text-4xl font-bold text-gray-800">{{user_profile.name}}</h1>
+              <p class="text-lg text-gray-600">{{user_profile.email}} | {{user_profile.phone}}</p>
+        </div>
+        <!-- Header section ends here-->
+        
+        <!-- Education section starts here-->
+        <div class="border-b pb-4  mb-6">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-2">Education</h2>
+            <p class="text-gray-700"> <span class="font-bold">Degree:</span> {{user_profile.degree}}</p>
+            <p class="text-gray-700"> <span class="font-bold">School:</span> {{user_profile.school}}</p>
+            <p class="text-gray-700"> <span class="font-bold">University:</span>    {{user_profile.university}}</p>
+        </div>
+        <!-- Education section ends here--> 
+
+        <!-- Summary section starts here-->
+        <div class="border-b pb-4  mb-6">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-2">Professional Summary</h2>
+            <p class="text-gray-700 leading-relaxed">{{user_profile.summary}}</p>
+        </div>
+        <!-- Summary section ends here  -->
+
+        <!-- Work Experience section starts here-->
+        <div class="border-b pb-4  mb-6">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-2">Work Experience</h2>
+            <p class="text-gray-700">{{user_profile.previous_work}}</p>
+        </div>
+        <!-- Work Experience section ends here-->   
+
+        <!-- Skills section starts here-->
+        <div class="border-b pb-4  mb-6">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-2">Skills</h2>
+            <p class="text-gray-700">{{user_profile.skills}}</p>
+        </div>
+        <!-- Skills section ends here-->
+
+        <!-- Print and Back button section starts here-->
+        <div class="text-center mt-8">
+            <button onclick="window.print()" class="bg-blue-600 hover:bg-blue-800 text-white font-bold py-2 px-6 rounded-md shadow">
+                Print CV
+            </button>
+            <a href="{% url 'edit_resume' %}" class="ml-4 bg-gray-600 hover:bg-gray-800 text-white font-bold py-2 px-6 rounded-md shadow">
+                Back to Home
+            </a>
+        </div>
+        <!-- Print and Back button section ends here-->
+      </div>
+    </body>
+</html>
