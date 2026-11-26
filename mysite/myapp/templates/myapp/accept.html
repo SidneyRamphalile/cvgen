@@ -1,0 +1,52 @@
+<html>
+
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Accept</title>         
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <div class = "bg-white rounded-lg shadow-lg w-full max-w-2xl">
+     <h2 class="text-2xl font-bold text-gray-800 mb-6">Create Profile</h2>  
+   <form action="POST" method="POST" class="space-y-4 p-6">
+        <div>
+            {% csrf_token %}
+            <label  class="block text-gray-700 font-medium" for="name">Name:</label>
+            <input class="w-full p-2 border rounded" type="text" id="name" name="name">
+        </div>
+        <div>
+            <label class="block text-gray-700 font-medium" for="email">Email:</label>
+            <input class="w-full p-2 border rounded" type="email" id="email" name="email">
+        </div>
+        <div>
+            <label class="block text-gray-700 font-medium" for="phone">Phone:</label>
+            <input class="w-full p-2 border rounded" type="text" id="phone" name="phone">
+        </div>
+        <div>
+            <label class="block text-gray-700 font-medium" for="degree">Degree:</label>
+            <input class="w-full p-2 border rounded" type="text" id="degree" name="degree">
+        </div>
+        <div>
+            <label class="block text-gray-700 font-medium" for="school">School:</label>
+            <input class="w-full p-2 border rounded" type="text" id="school" name="school">
+        </div>
+        <div>
+            <label class="block text-gray-700 font-medium" for="university">University:</label>
+            <input class="w-full p-2 border rounded" type="text" id="university" name="university">
+        </div>
+        <div>
+            <label class="block text-gray-700 font-medium" for="summary">Summary:</label>
+            <textarea class="w-full p-2 border rounded" id="summary" name="summary"></textarea>
+        </div>
+        <div>
+            <label class="block text-gray-700 font-medium" for="previous_work">Previous Work:</label>
+            <textarea class="w-full p-2 border rounded" id="previous_work" name="previous_work"></textarea>
+        </div>
+        <div>
+            <label class="block text-gray-700 font-medium" for="skills">Skills:</label>
+            <input class="w-full p-2 border rounded" type="text" id="skills" name="skills">
+        </div>
+        <button class="w-full bg-blue-500 text-white rounded hover:bg-blue-600">Submit</button>
+   </form>
+    </div>
+</body>
+</html>
