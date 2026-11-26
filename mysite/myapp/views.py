@@ -1,5 +1,6 @@
 from django.shortcuts import render, redirect, get_object_or_404
 from .models import Profile
+from xhtml2pdf import pisa
 
 def dashboard(request):
     resumes = Profile.objects.all()  # This line retrieves all Profile objects but doesn't do anything with them
@@ -28,3 +29,6 @@ def save_profile(request):
 def resume(request, id):
     user_profile = get_object_or_404(Profile, id=id)
     return render(request, 'myapp/resume.html', {'user_profile': user_profile})
+
+def download_resume(request, id):
+    user_profile = get_object_or_404(Profile, id=id)
